@@ -6,8 +6,8 @@
   },
   "proxies": [
     {
-      "address": "0x5e4861a80B55f035D899f66772117F00FA0E8e7B",
-      "txHash": "0x932eda38cc1fdf7d68bfa6ff11c8bbd443ef32ccdad4ebc55afc7f25fa4398ef",
+      "address": "0x28Df32a104D3657C2f3F715c01Bae19BD8187f8a",
+      "txHash": "0x8b85d6b651c3877638f156340abf3e91c964d7743444142f4a19e3e87fba6cc4",
       "kind": "transparent"
     },
     {
@@ -16,8 +16,8 @@
       "kind": "transparent"
     },
     {
-      "address": "0xB8dF0A949aC45ff8f401553A1dcb742Feb38E6D3",
-      "txHash": "0xb74ab579e8858301eeb9813c870a9cb3d8c1f3ba66715b024d6891e713e17c60",
+      "address": "0x33c0afE05226F3D6a047170cD8dEf3f2D1681634",
+      "txHash": "0x529b77207e3f541e0ba943d8577300cccab03ef788fe63570e02450b4a8b2bbf",
       "kind": "transparent"
     }
   ],

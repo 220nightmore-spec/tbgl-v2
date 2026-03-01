@@ -79,7 +79,7 @@ export class EthereumTBTCToken
       throw new Error("Signer not provided")
     }
 
-    const vault = await this._instance.owner()
+    const vault = "0x1549fB505Adb9AD4fE809CeC9b12483276cb1a2E"
     const extraData = this.buildRequestRedemptionData(
       EthereumAddress.from(redeemer),
       walletPublicKey,

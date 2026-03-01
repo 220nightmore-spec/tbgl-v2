@@ -3,7 +3,7 @@
   "chainId": "1",
   "contracts": {
     "Bank": {
-      "address": "0x65Fbae61ad2C8836fFbFB502A0dA41b0789D9Fc6",
+      "address": "0x9d5D7f83B01433f3EA13e0cfa55a4c1E655c29ff",
       "abi": [
         {
           "inputs": [],
@@ -539,7 +539,7 @@
       ]
     },
     "Bridge": {
-      "address": "0x5e4861a80B55f035D899f66772117F00FA0E8e7B",
+      "address": "0x28Df32a104D3657C2f3F715c01Bae19BD8187f8a",
       "abi": [
         {
           "inputs": [],
@@ -6375,7 +6375,7 @@
       ]
     },
     "Deposit": {
-      "address": "0xCD2EbDA2beA80484C55675e1965149054dCcD137",
+      "address": "0x98717eAf5a41e1AdD52FEdC9aACC7Df974b9FdD3",
       "abi": [
         {
           "anonymous": false,
@@ -6441,7 +6441,7 @@
       ]
     },
     "DepositSweep": {
-      "address": "0x392635646Bc22FC13C86859d1f02B27974aC9b95",
+      "address": "0x6Ed5E257cB933F47a476FAbD14B65828EA7C564e",
       "abi": [
         {
           "anonymous": false,
@@ -6567,7 +6567,7 @@
       ]
     },
     "Fraud": {
-      "address": "0x51bBeF1c7cC3a1D3bC5E64CE6C3BA6E66fbA3559",
+      "address": "0x0627a4659637b71BB253dC967462a9edd9964168",
       "abi": [
         {
           "anonymous": false,
@@ -6647,7 +6647,7 @@
       ]
     },
     "LightRelay": {
-      "address": "0x836cdFE63fe2d63f8Bdb69b96f6097F36635896E",
+      "address": "0x2D82cd95438D8CEc559C351d3Cb7ab984eFFec75",
       "abi": [
         {
           "anonymous": false,
@@ -8532,7 +8532,7 @@
       ]
     },
     "MovingFunds": {
-      "address": "0x3E0407765FaC663d391aE738f3Aa0c98EAb67a90",
+      "address": "0xEA559ffedCEa699F829FAef471A3510f75d65db8",
       "abi": [
         {
           "anonymous": false,
@@ -8664,7 +8664,7 @@
       ]
     },
     "Redemption": {
-      "address": "0x8EF1BEDA734E696CC055269b46BB5a0EC7Ac9f5E",
+      "address": "0x32D9EECe1129B378AE69978dd77e9ACB7D6Ed9De",
       "abi": [
         {
           "anonymous": false,
@@ -8750,7 +8750,7 @@
       ]
     },
     "RedemptionWatchtower": {
-      "address": "0xB8dF0A949aC45ff8f401553A1dcb742Feb38E6D3",
+      "address": "0x33c0afE05226F3D6a047170cD8dEf3f2D1681634",
       "abi": [
         {
           "inputs": [],
@@ -9498,7 +9498,7 @@
       ]
     },
     "TBTC": {
-      "address": "0x18084fbA666a33d37592fA2633fD49a74DD93a88",
+      "address": "0x2bA64EFB7A4Ec8983E22A49c81fa216AC33f383A",
       "abi": [
         {
           "inputs": [],
@@ -10025,7 +10025,7 @@
       ]
     },
     "TBTCVault": {
-      "address": "0x9C070027cdC9dc8F82416B2e5314E11DFb4FE3CD",
+      "address": "0x1549fB505Adb9AD4fE809CeC9b12483276cb1a2E",
       "abi": [
         {
           "inputs": [
@@ -12171,7 +12171,7 @@
       ]
     },
     "Wallets": {
-      "address": "0xc989d3E486AAe6355F65281B4d0bde08c8e32fBC",
+      "address": "0x7D0a270aBdE98C2f47dCE3D066eeB40C279781b4",
       "abi": [
         {
           "anonymous": false,
@@ -12277,7 +12277,7 @@
       ]
     },
     "ReimbursementPool": {
-      "address": "0x8adF3f35dBE4026112bCFc078872bcb967732Ea8",
+      "address": "0x06267809b782B52DE2a76157aD5773f280335f78",
       "abi": [
         {
           "inputs": [
@@ -12991,7 +12991,7 @@
       ]
     },
     "WalletRegistry": {
-      "address": "0x46d52E41C2F300BC82217Ce22b920c34995204eb",
+      "address": "0x827118841f6Da1A440301BCAc5912f56D689976d",
       "abi": [
         {
           "inputs": [
@@ -14892,7 +14892,7 @@
         },
         {
           "inputs": [],
-          "name": "DEPOSIT_MIN_AGE",
+          "name": "depositMinAge",
           "outputs": [
             {
               "internalType": "uint32",
@@ -14905,7 +14905,7 @@
         },
         {
           "inputs": [],
-          "name": "DEPOSIT_REFUND_SAFETY_MARGIN",
+          "name": "depositRefundSafetyMargin",
           "outputs": [
             {
               "internalType": "uint32",
@@ -14918,7 +14918,7 @@
         },
         {
           "inputs": [],
-          "name": "DEPOSIT_SWEEP_MAX_SIZE",
+          "name": "depositSweepMaxSize",
           "outputs": [
             {
               "internalType": "uint16",
@@ -14931,7 +14931,7 @@
         },
         {
           "inputs": [],
-          "name": "REDEMPTION_MAX_SIZE",
+          "name": "redemptionMaxSize",
           "outputs": [
             {
               "internalType": "uint16",
@@ -14944,7 +14944,7 @@
         },
         {
           "inputs": [],
-          "name": "REDEMPTION_REQUEST_MIN_AGE",
+          "name": "redemptionRequestMinAge",
           "outputs": [
             {
               "internalType": "uint32",
@@ -14957,7 +14957,7 @@
         },
         {
           "inputs": [],
-          "name": "REDEMPTION_REQUEST_TIMEOUT_SAFETY_MARGIN",
+          "name": "redemptionRequestTimeoutSafetyMargin",
           "outputs": [
             {
               "internalType": "uint32",

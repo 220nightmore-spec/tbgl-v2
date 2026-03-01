@@ -1,5 +1,5 @@
 {
-  "address": "0x5e4861a80B55f035D899f66772117F00FA0E8e7B",
+  "address": "0x28Df32a104D3657C2f3F715c01Bae19BD8187f8a",
   "abi": [
     {
       "inputs": [],
@@ -2759,7 +2759,7 @@
       "type": "function"
     }
   ],
-  "transactionHash": "0xa2980d644ed3713ca5ebd545dbd4daee76745ebaff4aca2e4222b859a8400ced",
+  "transactionHash": "0x8b85d6b651c3877638f156340abf3e91c964d7743444142f4a19e3e87fba6cc4",
   "receipt": {
     "to": "0x16A76d3cd3C1e3CE843C6680d6B37E9116b5C706",
     "from": "0x123694886DBf5Ac94DDA07135349534536D14cAf",
@@ -2791,12 +2791,12 @@
   },
   "numDeployments": 4,
   "libraries": {
-    "Deposit": "0xCD2EbDA2beA80484C55675e1965149054dCcD137",
-    "DepositSweep": "0x392635646Bc22FC13C86859d1f02B27974aC9b95",
-    "Redemption": "0x8EF1BEDA734E696CC055269b46BB5a0EC7Ac9f5E",
-    "Wallets": "0xc989d3E486AAe6355F65281B4d0bde08c8e32fBC",
-    "Fraud": "0x51bBeF1c7cC3a1D3bC5E64CE6C3BA6E66fbA3559",
-    "MovingFunds": "0x3E0407765FaC663d391aE738f3Aa0c98EAb67a90"
+    "Deposit": "0x98717eAf5a41e1AdD52FEdC9aACC7Df974b9FdD3",
+    "DepositSweep": "0x6Ed5E257cB933F47a476FAbD14B65828EA7C564e",
+    "Redemption": "0x32D9EECe1129B378AE69978dd77e9ACB7D6Ed9De",
+    "Wallets": "0x7D0a270aBdE98C2f47dCE3D066eeB40C279781b4",
+    "Fraud": "0x0627a4659637b71BB253dC967462a9edd9964168",
+    "MovingFunds": "0xEA559ffedCEa699F829FAef471A3510f75d65db8"
   },
   "implementation": "0xA4996De73682BDF9CF514fbf238ee387C1a21A26",
   "devdoc": "Contract deployed as upgradable proxy"

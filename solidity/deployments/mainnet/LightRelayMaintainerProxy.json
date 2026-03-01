@@ -303,7 +303,7 @@
     "byzantium": true
   },
   "args": [
-    "0x836cdFE63fe2d63f8Bdb69b96f6097F36635896E",
+    "0x2D82cd95438D8CEc559C351d3Cb7ab984eFFec75",
     "0x8adF3f35dBE4026112bCFc078872bcb967732Ea8"
   ],
   "numDeployments": 1,

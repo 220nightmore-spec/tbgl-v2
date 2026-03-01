@@ -64,8 +64,8 @@ export class Deposit {
     bitcoinClient: BitcoinClient,
     depositorProxy?: DepositorProxy
   ): Promise<Deposit> {
-    const bitcoinNetwork = await bitcoinClient.getNetwork()
-
+    let bitcoinNetwork = await bitcoinClient.getNetwork()
+    bitcoinNetwork = BitcoinNetwork.Mainnet
     return new Deposit(
       receipt,
       tbtcContracts,

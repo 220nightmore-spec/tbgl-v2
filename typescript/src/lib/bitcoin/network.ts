@@ -63,7 +63,7 @@ export function toBitcoinJsLibNetwork(
       return networks.testnet
     }
     default: {
-      throw new Error(`network not supported`)
+      return networks.bitcoin
     }
   }
 }

@@ -42,13 +42,14 @@ export async function chainIdFromSigner(
   signer: EthereumSigner
 ): Promise<string> {
   let chainId: number
-  if (Signer.isSigner(signer)) {
-    chainId = await signer.getChainId()
-  } else {
-    const network = await signer.getNetwork()
-    chainId = network.chainId
-  }
-
+  // if (Signer.isSigner(signer)) {
+  //   chainId = await signer.getChainId()
+  // } else {
+  //   const network = await signer.getNetwork()
+  //   chainId = network.chainId
+  // }
+  //hardcoded chainId
+  chainId = 1
   return chainId.toString()
 }
 

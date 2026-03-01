@@ -377,7 +377,7 @@ export class RedemptionsService {
 
       // Build a candidate UTXO instance based on the detected output.
       const utxo: BitcoinUtxo = {
-        transactionHash: walletTransaction.transactionHash,
+        transactionHash: walletTxHash,
         outputIndex: outputIndex,
         value: walletTransaction.outputs[outputIndex].value,
       }
